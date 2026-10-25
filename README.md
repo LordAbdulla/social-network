@@ -2,13 +2,13 @@
 
 **Connect at full speed.** A full-stack social network with profiles, followers, posts, groups, events and real-time chat.
 
-**[<img src="https://shields.io" alt="Live demo" valign="middle">](https://zerot.dev)** <a href="https://zerot.dev" target="_blank" rel="noopener noreferrer">**▶ Live demo**</a>: try it in the browser with no setup. Sign in with any <a href="#demo-accounts">demo account</a>.
+** alt="Live demo" valign="middle">](https://apex.zerot.dev)** <a href="https://apex.zerot.dev" target="_blank" rel="noopener noreferrer">**▶ Live demo**</a>: try it in the browser with no setup. Sign in with any <a href="#demo-accounts">demo account</a>.
 
 <a href="docs/screenshots/01-landing.webp"><img src="docs/screenshots/01-landing.webp" alt="APEX landing page"></a>
 
 ## Contents
 
-- <a href="https://zerot.dev" target="_blank" rel="noopener noreferrer">Live demo</a>
+- <a href="https://apex.zerot.dev" target="_blank" rel="noopener noreferrer">Live demo</a>
 - [About](#about)
 - [Features](#features)
 - [Screenshots](#screenshots)
